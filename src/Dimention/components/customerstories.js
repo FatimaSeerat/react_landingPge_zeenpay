@@ -14,7 +14,7 @@ const reviews = [
         name: "Jane Smith",
         pic: "https://randomuser.me/api/portraits/women/2.jpg",
         review: "Excellent quality and fast delivery. Everything arrived just as described. A wonderful shopping experience!",
-        status: "Frequent Buyer"
+        status: "Frequent buyer"
     },
     {
         name: "Mike Johnson",
